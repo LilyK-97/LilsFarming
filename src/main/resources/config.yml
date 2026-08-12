@@ -1,0 +1,48 @@
+# LilsFarming
+# Lightweight quality-of-life improvements for vanilla farming.
+
+features:
+
+  # Right-click a mature crop to harvest and immediately replant it.
+  right-click-harvest: true
+
+  # Automatically replant mature crops that are broken normally.
+  auto-replant: true
+
+  # Right-click a mature crop with a hoe to harvest nearby mature crops.
+  hoe-area-harvest: true
+
+
+crops:
+
+  wheat: true
+  carrots: true
+  potatoes: true
+  beetroot: true
+  nether-wart: true
+  cocoa: true
+
+
+hoe-harvest:
+
+  # Damage the hoe once whenever an area harvest is performed.
+  damage-tool: true
+
+  # Radius around the clicked crop.
+  #
+  # 0 = single block
+  # 1 = 3x3
+  # 2 = 5x5
+  # 3 = 7x7
+  # 4 = 9x9
+  radius:
+    wooden: 0
+    golden: 0
+    stone: 1
+    iron: 2
+    diamond: 3
+    netherite: 4
+
+  # If enabled, all mature supported crops inside the radius
+  # will be harvested, not just the crop type that was clicked.
+  harvest-mixed-crops: true

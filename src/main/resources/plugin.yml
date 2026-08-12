@@ -1,0 +1,19 @@
+name: LilsFarming
+version: '1.0.0'
+main: dev.lily.lilsfarming.LilsFarming
+api-version: '26.2'
+
+author: Lily
+description: Lightweight quality-of-life improvements for vanilla farming.
+
+commands:
+  farming:
+    description: Administrative commands for LilsFarming.
+    usage: /farming reload
+    aliases: [lfarming]
+    permission: lilsfarming.admin
+
+permissions:
+  lilsfarming.admin:
+    description: Allows access to LilsFarming administrative commands.
+    default: op
